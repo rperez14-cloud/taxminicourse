@@ -583,6 +583,7 @@ body {
   justify-content: center;
   transition: width 0.2s ease;
   white-space: nowrap;
+  min-width: 64px;
   padding: 0 8px;
 }
 
@@ -593,6 +594,7 @@ body {
   justify-content: center;
   transition: width 0.2s ease;
   white-space: nowrap;
+  min-width: 56px;
   padding: 0 8px;
 }
 
@@ -604,6 +606,7 @@ body {
   justify-content: center;
   transition: width 0.2s ease;
   white-space: nowrap;
+  min-width: 52px;
   padding: 0 6px;
 }
 
@@ -881,5 +884,60 @@ body {
 
   .card {
     padding: 20px;
+  }
+}
+
+@media (max-width: 520px) {
+  .topbar-inner {
+    padding: 10px 14px;
+    gap: 12px;
+  }
+
+  .course-shell {
+    padding: 18px 14px calc(48px + env(safe-area-inset-bottom, 0px));
+  }
+
+  .phone-frame {
+    max-width: 100%;
+    border-radius: 22px;
+  }
+
+  .player-controls {
+    max-width: 100%;
+    grid-template-columns: 1fr 1.15fr 1fr;
+    gap: 7px;
+  }
+
+  .player-controls .btn {
+    padding: 10px 8px;
+    font-size: 12px;
+    gap: 5px;
+    border-radius: 10px;
+  }
+
+  .player-subbar {
+    max-width: 100%;
+    font-size: 12.5px;
+  }
+
+  .card {
+    padding: 18px 16px;
+    border-radius: 18px;
+  }
+
+  .cta-actions {
+    flex-direction: column;
+  }
+
+  .cta-actions .btn {
+    width: 100%;
+  }
+
+  .complete-banner {
+    padding: 18px 16px;
+  }
+
+  .complete-banner .btn {
+    width: 100%;
   }
 }
