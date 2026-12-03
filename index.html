@@ -1,0 +1,206 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mini Curso: Antes de Entrar al Negocio de los Taxes · Rubén</title>
+    <meta
+      name="description"
+      content="Mini curso gratuito en español con las 7 claves que debes saber antes de emprender tu negocio como preparador de taxes. Por Rubén (+15 años de experiencia)."
+    />
+    <meta property="og:title" content="Mini Curso: Antes de Entrar al Negocio de los Taxes" />
+    <meta
+      property="og:description"
+      content="9 lecciones prácticas en video vertical sobre competencia, producto de banco, disponibilidad, clientes, expectativas, regulación e inversión real."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@700;800;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="bg-ambient" aria-hidden="true"></div>
+    <div class="bg-grid" aria-hidden="true"></div>
+
+    <!-- Sticky Course Topbar -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a href="#leccion-0" class="brand" id="brand-home">
+          <span class="brand-dot" aria-hidden="true"></span>
+          <span class="brand-text">
+            <strong>MINI CURSO</strong>
+            <span>Negocio de Taxes</span>
+          </span>
+        </a>
+
+        <div class="topbar-progress" aria-live="polite">
+          <div class="progress-meta">
+            <span class="progress-label">Tu progreso</span>
+            <span class="progress-count" id="progress-count">0 / 9</span>
+          </div>
+          <div class="progress-track">
+            <div class="progress-fill" id="progress-fill"></div>
+          </div>
+        </div>
+
+        <a
+          class="btn btn-gold btn-sm topbar-cta"
+          href="mailto:rcpcllc@gmail.com?subject=Consulta%20Mini%20Curso%20-%20Negocio%20de%20Taxes&body=Hola%20Rub%C3%A9n%2C%0A%0AAcabo%20de%20ver%20tu%20Mini%20Curso%20sobre%20el%20negocio%20de%20los%20taxes%20y%20me%20gustar%C3%ADa%20ayuda%20con%20el%20pr%C3%B3ximo%20paso."
+        >
+          Contactar a Rubén
+        </a>
+      </div>
+    </header>
+
+    <main class="course-shell">
+      <!-- Completion Celebration Banner (hidden until 9/9) -->
+      <section class="complete-banner" id="complete-banner" hidden>
+        <div class="complete-badge">✓ MINI CURSO COMPLETADO</div>
+        <div class="complete-copy">
+          <h2>¡Dominaste las 7 claves antes de entrar al negocio de los taxes!</h2>
+          <p>¿Listo para dar el próximo paso con claridad? Escríbele directamente a Rubén.</p>
+        </div>
+        <a
+          class="btn btn-gold"
+          href="mailto:rcpcllc@gmail.com?subject=Complet%C3%A9%20el%20Mini%20Curso%20-%20Pr%C3%B3ximo%20Paso&body=Hola%20Rub%C3%A9n%2C%0A%0AComplet%C3%A9%20las%209%20lecciones%20de%20tu%20Mini%20Curso%20y%20quiero%20conversar%20sobre%20mi%20pr%C3%B3ximo%20paso."
+        >
+          Escribir a Rubén →
+        </a>
+      </section>
+
+      <div class="course-grid">
+        <!-- LEFT COLUMN: 9:16 Vertical Course Player -->
+        <section class="player-col" aria-label="Reproductor de lección">
+          <div class="phone-stage">
+            <div class="phone-frame">
+              <video
+                id="course-video"
+                controls
+                playsinline
+                preload="metadata"
+                src="videos/00_Intro.mp4"
+              ></video>
+            </div>
+
+            <div class="player-controls">
+              <button type="button" class="btn btn-ghost" id="btn-prev" aria-label="Lección anterior">
+                ← Anterior
+              </button>
+
+              <button type="button" class="btn btn-complete" id="btn-toggle-complete">
+                <span class="check-ico">○</span> Marcar vista
+              </button>
+
+              <button type="button" class="btn btn-gold" id="btn-next" aria-label="Siguiente lección">
+                Siguiente →
+              </button>
+            </div>
+
+            <div class="player-subbar">
+              <label class="toggle-auto">
+                <input type="checkbox" id="chk-autonext" checked />
+                <span>Avance automático</span>
+              </label>
+
+              <button type="button" class="link-btn" id="btn-share-lesson">
+                Copiar enlace de lección
+              </button>
+            </div>
+          </div>
+        </section>
+
+        <!-- RIGHT COLUMN: Lesson Details, Tools, Transcript & Curriculum -->
+        <section class="content-col">
+          <!-- Active Lesson Detail Card -->
+          <article class="card lesson-detail" id="lesson-detail">
+            <div class="lesson-meta-row">
+              <span class="pill" id="lesson-badge">MINI CURSO · INTRO</span>
+              <span class="duration-chip" id="lesson-duration">0:53</span>
+            </div>
+
+            <h1 class="lesson-title" id="lesson-title">
+              ¿Preparador de Taxes o Negocio de Taxes?
+            </h1>
+            <p class="lesson-summary" id="lesson-summary"></p>
+
+            <div class="takeaways-box">
+              <h2 class="section-kicker">PUNTOS CLAVE DE ESTA LECCIÓN</h2>
+              <ul class="takeaways-list" id="lesson-takeaways"></ul>
+            </div>
+
+            <!-- Contextual Interactive Tool Slot (Lesson 2 Calculator / Lesson 7 Budget Estimator) -->
+            <div id="interactive-tool-slot"></div>
+
+            <!-- Expandable Transcript -->
+            <details class="transcript-drawer" id="transcript-drawer">
+              <summary>
+                <span>Ver transcripción completa de esta lección</span>
+                <span class="chev" aria-hidden="true">▾</span>
+              </summary>
+              <div class="transcript-body" id="lesson-transcript"></div>
+            </details>
+          </article>
+
+          <!-- Curriculum List -->
+          <section class="card curriculum-card" aria-label="Temario del mini curso">
+            <div class="curriculum-header">
+              <div>
+                <div class="section-kicker">TEMARIO COMPLETO</div>
+                <h2 class="curriculum-title">9 Lecciones · 6 min 30 seg</h2>
+              </div>
+              <button type="button" class="link-btn" id="btn-reset-progress" title="Reiniciar progreso">
+                Reiniciar
+              </button>
+            </div>
+            <div class="curriculum-list" id="curriculum-list" role="list"></div>
+          </section>
+
+          <!-- Instructor & Next Step CTA Card -->
+          <section class="card instructor-card" aria-label="Sobre el instructor y contacto">
+            <div class="instructor-top">
+              <div class="avatar-ring">
+                <img src="assets/ruben-headshot.jpg" alt="Rubén — Instructor del Mini Curso" />
+              </div>
+              <div class="instructor-info">
+                <div class="section-kicker">TU INSTRUCTOR</div>
+                <h2>Rubén</h2>
+                <p class="instructor-creds">
+                  +15 años en la industria de taxes · Preparador y Asistente Tecnológico
+                </p>
+              </div>
+            </div>
+
+            <p class="instructor-pitch">
+              ¿Tienes preguntas sobre cómo estructurar tu oficina, elegir software profesional o dar tu
+              próximo paso en el negocio de los taxes? Escríbeme directamente y te ayudo con el siguiente paso.
+            </p>
+
+            <div class="cta-actions">
+              <a
+                class="btn btn-gold btn-lg"
+                href="mailto:rcpcllc@gmail.com?subject=Consulta%20Mini%20Curso%20-%20Negocio%20de%20Taxes&body=Hola%20Rub%C3%A9n%2C%0A%0AAcabo%20de%20ver%20tu%20Mini%20Curso%20sobre%20el%20negocio%20de%20los%20taxes%20y%20tengo%20una%20pregunta%20sobre%20el%20pr%C3%B3ximo%20paso%3A%0A%0A"
+              >
+                ✉ Enviar Email a Rubén
+              </a>
+              <button type="button" class="btn btn-outline btn-lg" id="btn-copy-email" data-email="rcpcllc@gmail.com">
+                Copiar rcpcllc@gmail.com
+              </button>
+            </div>
+          </section>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <p>Mini Curso: Antes de Entrar al Negocio de los Taxes · Por Rubén · Contacto: <a href="mailto:rcpcllc@gmail.com">rcpcllc@gmail.com</a></p>
+    </footer>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="app.js"></script>
+  </body>
+</html>
